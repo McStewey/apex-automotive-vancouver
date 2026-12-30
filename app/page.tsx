@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { FormEvent, useState } from "react";
 
 const ecosystem = [
@@ -44,7 +45,7 @@ export default function Home() {
       <header className="site-header">
         <a className="brand" href="#top" aria-label="Apex Automotive home"><img src="/apex-logo.png" alt="" /><span>APEX <b>AUTOMOTIVE</b></span></a>
         <button className="menu-button" aria-label="Toggle navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>MENU</button>
-        <nav className={menuOpen ? "open" : ""} aria-label="Primary navigation" onClick={() => setMenuOpen(false)}><a href="/">Home</a><a href="/facility">Facility</a><a href="/specialty">Specialty shops</a><a href="/parts">Parts & tire</a><a href="/support">Operator support</a><a href="/pricing">Pricing</a></nav>
+        <nav className={menuOpen ? "open" : ""} aria-label="Primary navigation"><Link onClick={() => setMenuOpen(false)} href="/">Home</Link><Link onClick={() => setMenuOpen(false)} href="/facility">Facility</Link><Link onClick={() => setMenuOpen(false)} href="/specialty">Specialty shops</Link><Link onClick={() => setMenuOpen(false)} href="/parts">Parts & tire</Link><Link onClick={() => setMenuOpen(false)} href="/support">Operator support</Link><Link onClick={() => setMenuOpen(false)} href="/pricing">Pricing</Link></nav>
         <a className="header-cta" href="#apply">Lease a shop <span>↗</span></a>
       </header>
 
@@ -89,7 +90,7 @@ export default function Home() {
       </section>
 
       <section className="economics refined-economics" id="economics">
-        <div className="economics-copy"><p className="section-kicker">Transparent shop pricing</p><h2>Clear numbers.<br/>Meaningful upside.</h2><p>The Apex model uses standardized billable hours and a defined allocation for labor, parts participation, and shop supplies—so operators can understand how productive work translates into business revenue.</p><a className="text-link" href="/pricing">View the complete pricing model <span>↗</span></a></div>
+        <div className="economics-copy"><p className="section-kicker">Transparent shop pricing</p><h2>Clear numbers.<br/>Meaningful upside.</h2><p>The Apex model uses standardized billable hours and a defined allocation for labor, parts participation, and shop supplies—so operators can understand how productive work translates into business revenue.</p><Link className="text-link" href="/pricing">View the complete pricing model <span>↗</span></Link></div>
         <div className="pricing-summary"><article><small>CUSTOMER LABOR RATE</small><strong>$135 <em>per billable hour</em></strong><p>The published labor charge paid by the customer.</p></article><article><small>OPERATOR LABOR SHARE</small><strong>$100 <em>per billable hour</em></strong><p>The portion retained by the independent operator business.</p></article><article><small>PARTS PARTICIPATION</small><strong>10% <em>of the parts list price</em></strong><p>Paid to the operator on parts used in completed repairs.</p></article></div>
       </section>
 
