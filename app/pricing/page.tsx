@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { DetailPage } from "../components/SiteChrome";
 
 export default function Pricing(){return <DetailPage eyebrow="Transparent pricing model" title="Know how the work pays." intro="A straightforward framework designed to reward expertise, productive workflow, and long-term customer relationships." image="/operator-partners.png" imageAlt="Independent automotive shop owner-operators">
@@ -11,5 +12,5 @@ export default function Pricing(){return <DetailPage eyebrow="Transparent pricin
     <article><span>03</span><h2>Repair supplies fee</h2><p>Each repair includes a <strong>$20 shop-supplies fee</strong> supporting items such as rags, gloves, cleaning materials, spill cleanup, uniforms, and waste disposal.</p><div className="mini-split"><span>$10 <small>OPERATOR</small></span><span>$10 <small>APEX</small></span></div></article>
     <article><span>04</span><h2>Independent ownership</h2><p>Each two-bay location is operated by an independent company with two owner-operators. Operators build their own customer relationships and business value inside the Apex ecosystem.</p></article>
   </section>
-  <section className="pricing-disclosure"><h2>What is provided during qualification</h2><p>Lease pricing, optional-service costs, deposits, payment schedules, insurance requirements, and complete operating terms are provided directly to qualified applicants. They are not yet included here because the current brief does not establish those figures.</p><a className="primary-cta" href="/#apply">Request full terms <span>↗</span></a></section>
+  <section className="pricing-disclosure"><h2>What is provided during qualification</h2><p>Lease pricing, optional-service costs, deposits, payment schedules, insurance requirements, and complete operating terms are provided directly to qualified applicants. They are not yet included here because the current brief does not establish those figures.</p><Link className="primary-cta" href="/#apply">Request full terms <span>↗</span></Link></section>
 </DetailPage>}
